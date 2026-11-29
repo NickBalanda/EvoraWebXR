@@ -4,6 +4,8 @@ Aplicação web (sem instalação) que coloca o Templo Romano de Évora em reali
 Ao abrir o link, o utilizador é convidado a encontrar uma superfície plana (chão ou mesa),
 coloca o templo com um toque e pode **rodá-lo** e **aumentar/diminuir a escala**.
 
+**Ver online:** https://evorawebxr.github.io/EvoraWebXR/
+
 | Dispositivo | Como funciona |
 |---|---|
 | Android (Chrome) | WebXR: mensagem "Encontre uma superfície plana", toque para colocar, dois dedos a torcer = rodar, pinça = escala, um dedo = mover. |
@@ -46,10 +48,10 @@ ligar o telemóvel por USB e usar `chrome://inspect` → *Port forwarding* `8080
 
 ### Recomendado: GitHub Pages
 
-1. Fazer commit e push deste repositório para `github.com/NickBalanda/EvoraWebXR`.
+1. Fazer commit e push deste repositório para `github.com/evorawebxr/EvoraWebXR`.
 2. O repositório tem de ser **público** (no plano gratuito).
 3. No GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**.
-4. Passado um minuto fica disponível em **https://nickbalanda.github.io/EvoraWebXR/** (com HTTPS).
+4. Passado um minuto fica disponível em **https://evorawebxr.github.io/EvoraWebXR/** (com HTTPS).
 
 O ficheiro `.nojekyll` faz o GitHub Pages servir os ficheiros tal como estão.
 Limites: ficheiros até 100 MB e site até 1 GB — os modelos ficam muito abaixo disso.
